@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Monkey D. Luffy - Freelance Web Developer Portfolio">
+  <title>Monkey D. Luffy | Freelance Web Developer</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- ========== LEFT SIDEBAR (FIXED) – Match Reference ========== -->
+  <aside class="sidebar" id="sidebar">
+    <!-- Red toggle square (top-right of sidebar) -->
+    <button class="sidebar-toggle" id="sidebarToggle" aria-label="Toggle sidebar">
+      <i class="fas fa-arrow-right"></i>
+    </button>
+
+    <div class="sidebar-inner">
+      <!-- Logo: Monkey D. Luffy only -->
+      <div class="logo-block">
+        <a href="#home" class="logo logo-name-only">Monkey D. Luffy</a>
+      </div>
+
+      <!-- Navigation -->
+      <nav class="nav-menu">
+        <ul>
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#services" class="nav-link">Services</a></li>
+          <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+          <li><a href="#news" class="nav-link">News</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Follow me + Social (red squares, white icons) -->
+      <div class="sidebar-social">
+        <p class="follow-me">Follow me</p>
+        <div class="social-icons">
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+        </div>
+      </div>
+
+      <!-- Copyright (in sidebar) -->
+      <p class="sidebar-copyright">© <span id="year"></span> All Rights Reserved</p>
+    </div>
+  </aside>
+
+  <!-- Mobile menu toggle (hamburger) -->
+  <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+
+  <!-- ========== MAIN CONTENT ========== -->
+  <main class="main-content" id="mainContent">
+    <!-- ========== HERO ========== -->
+    <section id="home" class="hero">
+      <div class="hero-stars"></div>
+      <div class="hero-gradient"></div>
+      <div class="hero-silhouette" aria-hidden="true"></div>
+      <div class="hero-content">
+        <p class="hero-greeting">Hello</p>
+        <h1 class="hero-title">I'M MONKEY D. LUFFY</h1>
+        <p class="hero-subtitle">A Freelance <span class="text-accent">Web Developer</span></p>
+        <a href="#contact" class="btn btn-primary">Hire Me</a>
+      </div>
+      <div class="scroll-indicator">
+        <i class="fas fa-chevron-down"></i>
+      </div>
+    </section>
+
+    <!-- ========== ABOUT ========== -->
+    <section id="about" class="section about">
+      <div class="container">
+        <h2 class="section-title section-title-bar">About</h2>
+        <p class="section-subtitle-inline">I am <span class="text-accent">Freelancer</span></p>
+
+        <div class="about-grid">
+          <div class="about-text">
+            <p class="about-intro">
+              I'm a passionate freelance web developer dedicated to building modern, responsive, and user-friendly websites. With a focus on clean code and creative solutions, I help businesses bring their digital vision to life. Whether you need a stunning portfolio, an e-commerce site, or a custom web application, I'm here to turn your ideas into reality.
+            </p>
+            <div class="about-buttons">
+              <a href="#contact" class="btn btn-primary">Hire Me</a>
+              <a href="#" class="btn btn-outline">Download CV</a>
+            </div>
+            <div class="contact-cards">
+              <div class="contact-card">
+                <i class="fas fa-phone"></i>
+                <span class="contact-label">Phone</span>
+                <a href="tel:9840816482">9840816482</a>
+              </div>
+              <div class="contact-card">
+                <i class="fas fa-envelope"></i>
+                <span class="contact-label">Email</span>
+                <a href="mailto:reaperlags@gmail.com">reaperlags@gmail.com</a>
+              </div>
+            </div>
+          </div>
+          <div class="about-image">
+            <img src="profile.png" alt="Monkey D. Luffy" class="profile-img">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== SERVICES ========== -->
+    <section id="services" class="section services">
+      <div class="container">
+        <h2 class="section-title section-title-bar">Services</h2>
+
+        <div class="services-grid">
+          <div class="service-card">
+            <div class="service-header">
+              <span class="service-num">01</span>
+              <div class="service-icon"><i class="fas fa-desktop"></i></div>
+            </div>
+            <h3>Web Design</h3>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+          </div>
+          <div class="service-card">
+            <div class="service-header">
+              <span class="service-num">02</span>
+              <div class="service-icon"><i class="fas fa-code"></i></div>
+            </div>
+            <h3>Web Development</h3>
+            <p>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+          </div>
+          <div class="service-card">
+            <div class="service-header">
+              <span class="service-num">03</span>
+              <div class="service-icon"><i class="fas fa-paint-brush"></i></div>
+            </div>
+            <h3>Graphic Design</h3>
+            <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
+          </div>
+          <div class="service-card">
+            <div class="service-header">
+              <span class="service-num">04</span>
+              <div class="service-icon"><i class="fas fa-camera"></i></div>
+            </div>
+            <h3>Photography</h3>
+            <p>Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+          </div>
+          <div class="service-card">
+            <div class="service-header">
+              <span class="service-num">05</span>
+              <div class="service-icon"><i class="fas fa-mobile-alt"></i></div>
+            </div>
+            <h3>Mobile Apps</h3>
+            <p>Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium.</p>
+          </div>
+          <div class="service-card">
+            <div class="service-header">
+              <span class="service-num">06</span>
+              <div class="service-icon"><i class="fas fa-bullhorn"></i></div>
+            </div>
+            <h3>Branding</h3>
+            <p>Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== PORTFOLIO ========== -->
+    <section id="portfolio" class="section portfolio">
+      <div class="container">
+        <h2 class="section-title section-title-bar">Portfolio</h2>
+        <p class="section-subtitle-inline">My Work</p>
+        <div class="portfolio-grid">
+          <div class="portfolio-item">
+            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&h=450&fit=crop" alt="Analytics Dashboard">
+            <div class="portfolio-overlay"><span>Analytics Dashboard</span></div>
+          </div>
+          <div class="portfolio-item">
+            <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?w=600&h=450&fit=crop" alt="Dev Team Collaboration">
+            <div class="portfolio-overlay"><span>Dev Team Collaboration</span></div>
+          </div>
+          <div class="portfolio-item">
+            <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=600&h=450&fit=crop" alt="Mobile App UI">
+            <div class="portfolio-overlay"><span>Mobile App UI</span></div>
+          </div>
+          <div class="portfolio-item">
+            <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?w=600&h=450&fit=crop" alt="E-Commerce Store">
+            <div class="portfolio-overlay"><span>E-Commerce Store</span></div>
+          </div>
+          <div class="portfolio-item">
+            <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=600&h=450&fit=crop" alt="Brand Website">
+            <div class="portfolio-overlay"><span>Brand Website</span></div>
+          </div>
+          <div class="portfolio-item">
+            <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=600&h=450&fit=crop" alt="Code & Design">
+            <div class="portfolio-overlay"><span>Code & Design</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== NEWS ========== -->
+    <section id="news" class="section news">
+      <div class="container">
+        <h2 class="section-title section-title-bar">News</h2>
+        <p class="section-subtitle-inline">Latest Updates</p>
+        <div class="news-placeholder">
+          <i class="fas fa-newspaper"></i>
+          <p>Stay tuned for updates, blog posts, and industry insights.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CONTACT ========== -->
+    <section id="contact" class="section contact">
+      <div class="container">
+        <h2 class="section-title section-title-bar">Contact</h2>
+        <p class="section-subtitle-inline">Get In Touch</p>
+        <div class="contact-info-cards">
+          <div class="contact-info-card">
+            <i class="fas fa-phone"></i>
+            <h3>Phone</h3>
+            <a href="tel:9840816482">9840816482</a>
+          </div>
+          <div class="contact-info-card">
+            <i class="fas fa-envelope"></i>
+            <h3>Email</h3>
+            <a href="mailto:reaperlags@gmail.com">reaperlags@gmail.com</a>
+          </div>
+        </div>
+        <form class="contact-form" id="contactForm">
+          <div class="form-row">
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Your Email" required>
+          </div>
+          <input type="text" name="subject" placeholder="Subject">
+          <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+          <button type="submit" class="btn btn-primary">Send Message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
